@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>포모도로 + 할일 트래커</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>포모도로 트래커</h1>
+      <p class="subtitle">집중하고, 기록하고, 쌓아가세요</p>
+    </header>
+
+    <section class="timer-card" id="timerCard">
+      <div class="mode-tabs">
+        <button class="mode-tab active" data-mode="work">집중 25분</button>
+        <button class="mode-tab" data-mode="short">짧은 휴식 5분</button>
+        <button class="mode-tab" data-mode="long">긴 휴식 15분</button>
+      </div>
+
+      <div class="time-display" id="timeDisplay">25:00</div>
+
+      <div class="current-task" id="currentTaskLabel">선택된 할 일 없음</div>
+
+      <div class="controls">
+        <button id="startBtn" class="btn primary">시작</button>
+        <button id="resetBtn" class="btn">초기화</button>
+      </div>
+    </section>
+
+    <section class="stats-card">
+      <div class="stat">
+        <span class="stat-value" id="statToday">0</span>
+        <span class="stat-label">오늘 완료한 세션</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value" id="statMinutes">0</span>
+        <span class="stat-label">오늘 집중 분</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value" id="statStreak">0</span>
+        <span class="stat-label">연속 세션</span>
+      </div>
+    </section>
+
+    <section class="tasks-card">
+      <h2>할 일</h2>
+      <form id="taskForm" class="task-form">
+        <input type="text" id="taskInput" placeholder="할 일을 입력하세요" autocomplete="off">
+        <button type="submit" class="btn primary">추가</button>
+      </form>
+      <ul id="taskList" class="task-list"></ul>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
